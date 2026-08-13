@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+env/
+ENV/
+node_modules/
+dist/
+build/
+flowcrm.db
+.env
+.DS_Store
+.idea/
+.vscode/
+*.log
